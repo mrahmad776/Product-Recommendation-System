@@ -396,3 +396,4 @@ def render_benchmarks_page(artifacts: dict[str, Any]) -> None:
                     f'</div>'
                 )
                 st.markdown(eval_table_html, unsafe_allow_html=True)
+
