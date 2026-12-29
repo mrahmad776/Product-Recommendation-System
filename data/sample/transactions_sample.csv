@@ -1,0 +1,201 @@
+transaction_id,basket_id,customer_id,timestamp,month,season,product_id,product_name,category,quantity,unit_price,total_price
+TXN_000001,BASK_00001,CUST_0300,2025-01-01 09:20:47,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000002,BASK_00001,CUST_0300,2025-01-01 09:20:47,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,1,11.0,11.0
+TXN_000003,BASK_00001,CUST_0300,2025-01-01 09:20:47,1,Off-Peak,SKU-025,Oil Pastel Set 18-Color,Art & Geometry,1,5.4,5.4
+TXN_000004,BASK_00001,CUST_0300,2025-01-01 09:20:47,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,3,4.8,14.4
+TXN_000005,BASK_00001,CUST_0300,2025-01-01 09:20:47,1,Off-Peak,SKU-039,Whiteboard Marker 4-Pack,Writing Instruments,1,4.6,4.6
+TXN_000006,BASK_00002,CUST_0249,2025-01-01 09:48:32,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000007,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000008,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,1,11.0,11.0
+TXN_000009,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000010,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-040,Fountain Pen Ink Cartridges,Writing Instruments,3,3.8,11.4
+TXN_000011,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000012,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000013,BASK_00003,CUST_0139,2025-01-01 11:03:04,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000014,BASK_00004,CUST_0183,2025-01-01 12:11:16,1,Off-Peak,SKU-042,Canvas Pencil Pouch,School Bags & Organizers,1,5.5,5.5
+TXN_000015,BASK_00004,CUST_0183,2025-01-01 12:11:16,1,Off-Peak,SKU-054,Mystery Thriller Paperback,Fiction & Reading,1,11.8,11.8
+TXN_000016,BASK_00005,CUST_0180,2025-01-01 13:09:02,1,Off-Peak,SKU-043,Expanding Document Folder,School Bags & Organizers,1,6.4,6.4
+TXN_000017,BASK_00006,CUST_0217,2025-01-01 14:38:01,1,Off-Peak,SKU-031,Blue Ballpoint Pack,Writing Instruments,1,2.8,2.8
+TXN_000018,BASK_00006,CUST_0217,2025-01-01 14:38:01,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,1,12.5,12.5
+TXN_000019,BASK_00006,CUST_0217,2025-01-01 14:38:01,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000020,BASK_00006,CUST_0217,2025-01-01 14:38:01,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,2,2.2,4.4
+TXN_000021,BASK_00006,CUST_0217,2025-01-01 14:38:01,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000022,BASK_00007,CUST_0015,2025-01-01 17:31:34,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000023,BASK_00007,CUST_0015,2025-01-01 17:31:34,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000024,BASK_00007,CUST_0015,2025-01-01 17:31:34,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000025,BASK_00007,CUST_0015,2025-01-01 17:31:34,1,Off-Peak,SKU-047,Zippered Laptop Sleeve,School Bags & Organizers,1,18.0,18.0
+TXN_000026,BASK_00008,CUST_0259,2025-01-01 17:44:22,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,1,11.0,11.0
+TXN_000027,BASK_00008,CUST_0259,2025-01-01 17:44:22,1,Off-Peak,SKU-040,Fountain Pen Ink Cartridges,Writing Instruments,1,3.8,3.8
+TXN_000028,BASK_00008,CUST_0259,2025-01-01 17:44:22,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000029,BASK_00009,CUST_0262,2025-01-01 17:47:14,1,Off-Peak,SKU-010,Economics Revision Workbook,Textbooks & Exam Guides,1,16.0,16.0
+TXN_000030,BASK_00009,CUST_0262,2025-01-01 17:47:14,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000031,BASK_00009,CUST_0262,2025-01-01 17:47:14,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000032,BASK_00010,CUST_0120,2025-01-01 19:13:36,1,Off-Peak,SKU-044,Mesh Desk Organizer,School Bags & Organizers,1,12.5,12.5
+TXN_000033,BASK_00010,CUST_0120,2025-01-01 19:13:36,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000034,BASK_00010,CUST_0120,2025-01-01 19:13:36,1,Off-Peak,SKU-050,Rolling Trolley School Bag,School Bags & Organizers,2,34.5,69.0
+TXN_000035,BASK_00010,CUST_0120,2025-01-01 19:13:36,1,Off-Peak,SKU-009,World History Study Guide,Textbooks & Exam Guides,1,15.5,15.5
+TXN_000036,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000037,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000038,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000039,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-054,Mystery Thriller Paperback,Fiction & Reading,1,11.8,11.8
+TXN_000040,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000041,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000042,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-027,Technical Drafting Compass,Art & Geometry,1,4.9,4.9
+TXN_000043,BASK_00011,CUST_0167,2025-01-01 19:31:28,1,Off-Peak,SKU-047,Zippered Laptop Sleeve,School Bags & Organizers,1,18.0,18.0
+TXN_000044,BASK_00012,CUST_0186,2025-01-01 20:54:56,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000045,BASK_00012,CUST_0186,2025-01-01 20:54:56,1,Off-Peak,SKU-058,Adjustable Book Stand,Fiction & Reading,1,15.0,15.0
+TXN_000046,BASK_00012,CUST_0186,2025-01-01 20:54:56,1,Off-Peak,SKU-006,Computer Science Foundations,Textbooks & Exam Guides,1,22.0,22.0
+TXN_000047,BASK_00013,CUST_0299,2025-01-02 09:45:28,1,Off-Peak,SKU-048,Acrylic Bookends Pair,School Bags & Organizers,1,11.5,11.5
+TXN_000048,BASK_00014,CUST_0293,2025-01-02 10:13:47,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,2,2.4,4.8
+TXN_000049,BASK_00014,CUST_0293,2025-01-02 10:13:47,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000050,BASK_00014,CUST_0293,2025-01-02 10:13:47,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000051,BASK_00014,CUST_0293,2025-01-02 10:13:47,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000052,BASK_00015,CUST_0232,2025-01-02 10:24:12,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000053,BASK_00015,CUST_0232,2025-01-02 10:24:12,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000054,BASK_00015,CUST_0232,2025-01-02 10:24:12,1,Off-Peak,SKU-028,T-Square Acrylic Ruler,Art & Geometry,1,5.8,5.8
+TXN_000055,BASK_00016,CUST_0106,2025-01-02 12:01:02,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,1,2.2,2.2
+TXN_000056,BASK_00017,CUST_0202,2025-01-02 12:16:17,1,Off-Peak,SKU-042,Canvas Pencil Pouch,School Bags & Organizers,2,5.5,11.0
+TXN_000057,BASK_00017,CUST_0202,2025-01-02 12:16:17,1,Off-Peak,SKU-060,Literary Quote Notebook,Fiction & Reading,1,6.0,6.0
+TXN_000058,BASK_00017,CUST_0202,2025-01-02 12:16:17,1,Off-Peak,SKU-018,Pocket Memo Pad,Notebooks & Registers,2,1.8,3.6
+TXN_000059,BASK_00018,CUST_0133,2025-01-02 16:40:31,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000060,BASK_00018,CUST_0133,2025-01-02 16:40:31,1,Off-Peak,SKU-018,Pocket Memo Pad,Notebooks & Registers,1,1.8,1.8
+TXN_000061,BASK_00019,CUST_0169,2025-01-02 18:24:16,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000062,BASK_00020,CUST_0195,2025-01-02 20:13:58,1,Off-Peak,SKU-057,Poetry Pocket Edition,Fiction & Reading,1,8.5,8.5
+TXN_000063,BASK_00021,CUST_0288,2025-01-02 20:17:17,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000064,BASK_00021,CUST_0288,2025-01-02 20:17:17,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000065,BASK_00021,CUST_0288,2025-01-02 20:17:17,1,Off-Peak,SKU-056,Short Stories Collection,Fiction & Reading,2,10.5,21.0
+TXN_000066,BASK_00021,CUST_0288,2025-01-02 20:17:17,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000067,BASK_00022,CUST_0270,2025-01-02 20:33:20,1,Off-Peak,SKU-004,Chemistry Lab & Theory Book,Textbooks & Exam Guides,1,19.5,19.5
+TXN_000068,BASK_00022,CUST_0270,2025-01-02 20:33:20,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,2,2.4,4.8
+TXN_000069,BASK_00022,CUST_0270,2025-01-02 20:33:20,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000070,BASK_00022,CUST_0270,2025-01-02 20:33:20,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000071,BASK_00023,CUST_0159,2025-01-03 09:36:20,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000072,BASK_00023,CUST_0159,2025-01-03 09:36:20,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000073,BASK_00023,CUST_0159,2025-01-03 09:36:20,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000074,BASK_00024,CUST_0211,2025-01-03 10:24:39,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000075,BASK_00024,CUST_0211,2025-01-03 10:24:39,1,Off-Peak,SKU-025,Oil Pastel Set 18-Color,Art & Geometry,1,5.4,5.4
+TXN_000076,BASK_00025,CUST_0021,2025-01-03 10:52:02,1,Off-Peak,SKU-058,Adjustable Book Stand,Fiction & Reading,1,15.0,15.0
+TXN_000077,BASK_00025,CUST_0021,2025-01-03 10:52:02,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,1,2.2,2.2
+TXN_000078,BASK_00025,CUST_0021,2025-01-03 10:52:02,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000079,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000080,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-059,Fabric Book Sleeve,Fiction & Reading,1,9.2,9.2
+TXN_000081,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,2,3.2,6.4
+TXN_000082,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000083,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000084,BASK_00026,CUST_0252,2025-01-03 13:01:01,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000085,BASK_00027,CUST_0267,2025-01-03 13:01:45,1,Off-Peak,SKU-020,Subject Divider Tabs,Notebooks & Registers,1,2.6,2.6
+TXN_000086,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000087,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,1,11.0,11.0
+TXN_000088,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000089,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000090,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-045,Ring Binder A4 2-Inch,School Bags & Organizers,1,5.2,5.2
+TXN_000091,BASK_00028,CUST_0142,2025-01-03 14:00:18,1,Off-Peak,SKU-055,Science Fiction Anthology,Fiction & Reading,2,14.2,28.4
+TXN_000092,BASK_00029,CUST_0027,2025-01-03 14:25:35,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,2,14.0,28.0
+TXN_000093,BASK_00029,CUST_0027,2025-01-03 14:25:35,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000094,BASK_00029,CUST_0027,2025-01-03 14:25:35,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000095,BASK_00029,CUST_0027,2025-01-03 14:25:35,1,Off-Peak,SKU-009,World History Study Guide,Textbooks & Exam Guides,1,15.5,15.5
+TXN_000096,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,1,12.5,12.5
+TXN_000097,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000098,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,1,2.2,2.2
+TXN_000099,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000100,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000101,BASK_00030,CUST_0084,2025-01-03 15:10:40,1,Off-Peak,SKU-026,Watercolor Pan Palette,Art & Geometry,1,7.2,7.2
+TXN_000102,BASK_00031,CUST_0051,2025-01-03 16:00:46,1,Off-Peak,SKU-007,Biology Illustrated Textbook,Textbooks & Exam Guides,1,20.0,20.0
+TXN_000103,BASK_00031,CUST_0051,2025-01-03 16:00:46,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000104,BASK_00031,CUST_0051,2025-01-03 16:00:46,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000105,BASK_00031,CUST_0051,2025-01-03 16:00:46,1,Off-Peak,SKU-046,Insulated Lunch Bag,School Bags & Organizers,1,14.5,14.5
+TXN_000106,BASK_00031,CUST_0051,2025-01-03 16:00:46,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000107,BASK_00032,CUST_0202,2025-01-03 16:01:37,1,Off-Peak,SKU-026,Watercolor Pan Palette,Art & Geometry,1,7.2,7.2
+TXN_000108,BASK_00033,CUST_0183,2025-01-03 17:13:43,1,Off-Peak,SKU-048,Acrylic Bookends Pair,School Bags & Organizers,1,11.5,11.5
+TXN_000109,BASK_00033,CUST_0183,2025-01-03 17:13:43,1,Off-Peak,SKU-058,Adjustable Book Stand,Fiction & Reading,1,15.0,15.0
+TXN_000110,BASK_00033,CUST_0183,2025-01-03 17:13:43,1,Off-Peak,SKU-019,Index Flashcards 100pk,Notebooks & Registers,1,3.4,3.4
+TXN_000111,BASK_00033,CUST_0183,2025-01-03 17:13:43,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000112,BASK_00034,CUST_0281,2025-01-03 17:54:51,1,Off-Peak,SKU-048,Acrylic Bookends Pair,School Bags & Organizers,2,11.5,23.0
+TXN_000113,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-058,Adjustable Book Stand,Fiction & Reading,1,15.0,15.0
+TXN_000114,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,3,12.5,37.5
+TXN_000115,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000116,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-043,Expanding Document Folder,School Bags & Organizers,3,6.4,19.2
+TXN_000117,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,2,4.5,9.0
+TXN_000118,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,1,2.2,2.2
+TXN_000119,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000120,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000121,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000122,BASK_00035,CUST_0064,2025-01-03 19:37:41,1,Off-Peak,SKU-020,Subject Divider Tabs,Notebooks & Registers,1,2.6,2.6
+TXN_000123,BASK_00036,CUST_0123,2025-01-03 20:50:31,1,Off-Peak,SKU-039,Whiteboard Marker 4-Pack,Writing Instruments,1,4.6,4.6
+TXN_000124,BASK_00037,CUST_0026,2025-01-04 09:25:15,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000125,BASK_00037,CUST_0026,2025-01-04 09:25:15,1,Off-Peak,SKU-057,Poetry Pocket Edition,Fiction & Reading,1,8.5,8.5
+TXN_000126,BASK_00038,CUST_0048,2025-01-04 10:48:01,1,Off-Peak,SKU-059,Fabric Book Sleeve,Fiction & Reading,1,9.2,9.2
+TXN_000127,BASK_00038,CUST_0048,2025-01-04 10:48:01,1,Off-Peak,SKU-013,Plastic Book Cover Roll,Notebooks & Registers,1,3.5,3.5
+TXN_000128,BASK_00038,CUST_0048,2025-01-04 10:48:01,1,Off-Peak,SKU-018,Pocket Memo Pad,Notebooks & Registers,1,1.8,1.8
+TXN_000129,BASK_00038,CUST_0048,2025-01-04 10:48:01,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000130,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-048,Acrylic Bookends Pair,School Bags & Organizers,1,11.5,11.5
+TXN_000131,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000132,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,1,14.0,14.0
+TXN_000133,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000134,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-033,Highlighter Set,Writing Instruments,1,4.5,4.5
+TXN_000135,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000136,BASK_00039,CUST_0086,2025-01-04 11:23:10,1,Off-Peak,SKU-036,Sticky Notes Pad,Writing Instruments,1,1.9,1.9
+TXN_000137,BASK_00040,CUST_0249,2025-01-04 11:25:43,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000138,BASK_00040,CUST_0249,2025-01-04 11:25:43,1,Off-Peak,SKU-028,T-Square Acrylic Ruler,Art & Geometry,1,5.8,5.8
+TXN_000139,BASK_00041,CUST_0215,2025-01-04 13:28:45,1,Off-Peak,SKU-040,Fountain Pen Ink Cartridges,Writing Instruments,1,3.8,3.8
+TXN_000140,BASK_00041,CUST_0215,2025-01-04 13:28:45,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000141,BASK_00041,CUST_0215,2025-01-04 13:28:45,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000142,BASK_00041,CUST_0215,2025-01-04 13:28:45,1,Off-Peak,SKU-047,Zippered Laptop Sleeve,School Bags & Organizers,1,18.0,18.0
+TXN_000143,BASK_00042,CUST_0156,2025-01-04 14:18:38,1,Off-Peak,SKU-008,Statistics Formula Compendium,Textbooks & Exam Guides,1,12.0,12.0
+TXN_000144,BASK_00043,CUST_0032,2025-01-04 14:53:37,1,Off-Peak,SKU-008,Statistics Formula Compendium,Textbooks & Exam Guides,1,12.0,12.0
+TXN_000145,BASK_00044,CUST_0138,2025-01-04 16:15:19,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,2,2.2,4.4
+TXN_000146,BASK_00044,CUST_0138,2025-01-04 16:15:19,1,Off-Peak,SKU-009,World History Study Guide,Textbooks & Exam Guides,1,15.5,15.5
+TXN_000147,BASK_00045,CUST_0167,2025-01-04 16:44:16,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000148,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,1,12.5,12.5
+TXN_000149,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000150,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,2,3.2,6.4
+TXN_000151,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,1,2.2,2.2
+TXN_000152,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000153,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-050,Rolling Trolley School Bag,School Bags & Organizers,1,34.5,34.5
+TXN_000154,BASK_00046,CUST_0182,2025-01-04 16:46:12,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000155,BASK_00047,CUST_0015,2025-01-04 18:42:03,1,Off-Peak,SKU-005,English Grammar Handbook,Textbooks & Exam Guides,1,13.5,13.5
+TXN_000156,BASK_00048,CUST_0190,2025-01-04 20:00:51,1,Off-Peak,SKU-005,English Grammar Handbook,Textbooks & Exam Guides,1,13.5,13.5
+TXN_000157,BASK_00048,CUST_0190,2025-01-04 20:00:51,1,Off-Peak,SKU-008,Statistics Formula Compendium,Textbooks & Exam Guides,1,12.0,12.0
+TXN_000158,BASK_00049,CUST_0285,2025-01-05 09:20:10,1,Off-Peak,SKU-058,Adjustable Book Stand,Fiction & Reading,1,15.0,15.0
+TXN_000159,BASK_00049,CUST_0285,2025-01-05 09:20:10,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,1,12.5,12.5
+TXN_000160,BASK_00049,CUST_0285,2025-01-05 09:20:10,1,Off-Peak,SKU-040,Fountain Pen Ink Cartridges,Writing Instruments,1,3.8,3.8
+TXN_000161,BASK_00049,CUST_0285,2025-01-05 09:20:10,1,Off-Peak,SKU-015,Grid Graph Notebook 100p,Notebooks & Registers,1,3.1,3.1
+TXN_000162,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,3,5.5,16.5
+TXN_000163,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,2,11.0,22.0
+TXN_000164,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000165,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2
+TXN_000166,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000167,BASK_00050,CUST_0003,2025-01-05 09:27:03,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000168,BASK_00051,CUST_0103,2025-01-05 12:38:44,1,Off-Peak,SKU-038,HB Graphite Pencil 12pk,Writing Instruments,2,2.1,4.2
+TXN_000169,BASK_00052,CUST_0300,2025-01-05 14:10:26,1,Off-Peak,SKU-010,Economics Revision Workbook,Textbooks & Exam Guides,1,16.0,16.0
+TXN_000170,BASK_00052,CUST_0300,2025-01-05 14:10:26,1,Off-Peak,SKU-054,Mystery Thriller Paperback,Fiction & Reading,1,11.8,11.8
+TXN_000171,BASK_00053,CUST_0115,2025-01-05 14:13:40,1,Off-Peak,SKU-025,Oil Pastel Set 18-Color,Art & Geometry,2,5.4,10.8
+TXN_000172,BASK_00054,CUST_0293,2025-01-05 14:44:24,1,Off-Peak,SKU-017,A4 Loose Leaf Ream 500s,Notebooks & Registers,1,7.9,7.9
+TXN_000173,BASK_00054,CUST_0293,2025-01-05 14:44:24,1,Off-Peak,SKU-028,T-Square Acrylic Ruler,Art & Geometry,1,5.8,5.8
+TXN_000174,BASK_00055,CUST_0050,2025-01-05 14:50:05,1,Off-Peak,SKU-051,Classic Fiction Novel,Fiction & Reading,1,12.5,12.5
+TXN_000175,BASK_00055,CUST_0050,2025-01-05 14:50:05,1,Off-Peak,SKU-059,Fabric Book Sleeve,Fiction & Reading,1,9.2,9.2
+TXN_000176,BASK_00055,CUST_0050,2025-01-05 14:50:05,1,Off-Peak,SKU-052,Magnetic Bookmark,Fiction & Reading,2,2.2,4.4
+TXN_000177,BASK_00055,CUST_0050,2025-01-05 14:50:05,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000178,BASK_00055,CUST_0050,2025-01-05 14:50:05,1,Off-Peak,SKU-053,Reading Light Clip,Fiction & Reading,1,7.5,7.5
+TXN_000179,BASK_00056,CUST_0113,2025-01-05 15:13:21,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000180,BASK_00056,CUST_0113,2025-01-05 15:13:21,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,2,3.2,6.4
+TXN_000181,BASK_00056,CUST_0113,2025-01-05 15:13:21,1,Off-Peak,SKU-025,Oil Pastel Set 18-Color,Art & Geometry,1,5.4,5.4
+TXN_000182,BASK_00056,CUST_0113,2025-01-05 15:13:21,1,Off-Peak,SKU-012,Ruled Notebook 120p,Notebooks & Registers,1,2.5,2.5
+TXN_000183,BASK_00057,CUST_0083,2025-01-05 15:16:40,1,Off-Peak,SKU-024,Colored Pencils 24-Pack,Art & Geometry,1,6.2,6.2
+TXN_000184,BASK_00057,CUST_0083,2025-01-05 15:16:40,1,Off-Peak,SKU-043,Expanding Document Folder,School Bags & Organizers,1,6.4,6.4
+TXN_000185,BASK_00057,CUST_0083,2025-01-05 15:16:40,1,Off-Peak,SKU-009,World History Study Guide,Textbooks & Exam Guides,2,15.5,31.0
+TXN_000186,BASK_00058,CUST_0163,2025-01-05 16:07:51,1,Off-Peak,SKU-013,Plastic Book Cover Roll,Notebooks & Registers,2,3.5,7.0
+TXN_000187,BASK_00059,CUST_0023,2025-01-05 17:12:06,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,2,3.2,6.4
+TXN_000188,BASK_00059,CUST_0023,2025-01-05 17:12:06,1,Off-Peak,SKU-023,Paint Brush Pack,Art & Geometry,1,4.8,4.8
+TXN_000189,BASK_00059,CUST_0023,2025-01-05 17:12:06,1,Off-Peak,SKU-055,Science Fiction Anthology,Fiction & Reading,1,14.2,14.2
+TXN_000190,BASK_00059,CUST_0023,2025-01-05 17:12:06,1,Off-Peak,SKU-008,Statistics Formula Compendium,Textbooks & Exam Guides,1,12.0,12.0
+TXN_000191,BASK_00060,CUST_0163,2025-01-05 17:15:01,1,Off-Peak,SKU-060,Literary Quote Notebook,Fiction & Reading,1,6.0,6.0
+TXN_000192,BASK_00060,CUST_0163,2025-01-05 17:15:01,1,Off-Peak,SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,1,21.0,21.0
+TXN_000193,BASK_00060,CUST_0163,2025-01-05 17:15:01,1,Off-Peak,SKU-039,Whiteboard Marker 4-Pack,Writing Instruments,1,4.6,4.6
+TXN_000194,BASK_00061,CUST_0142,2025-01-05 17:42:04,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,2,2.4,4.8
+TXN_000195,BASK_00061,CUST_0142,2025-01-05 17:42:04,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,2,3.2,6.4
+TXN_000196,BASK_00061,CUST_0142,2025-01-05 17:42:04,1,Off-Peak,SKU-050,Rolling Trolley School Bag,School Bags & Organizers,2,34.5,69.0
+TXN_000197,BASK_00062,CUST_0006,2025-01-05 18:18:06,1,Off-Peak,SKU-021,A4 Sketchbook,Art & Geometry,1,5.5,5.5
+TXN_000198,BASK_00062,CUST_0006,2025-01-05 18:18:06,1,Off-Peak,SKU-022,Acrylic Paint Set,Art & Geometry,1,11.0,11.0
+TXN_000199,BASK_00062,CUST_0006,2025-01-05 18:18:06,1,Off-Peak,SKU-035,Correction Tape,Writing Instruments,1,2.4,2.4
+TXN_000200,BASK_00062,CUST_0006,2025-01-05 18:18:06,1,Off-Peak,SKU-032,Gel Pen Pack,Writing Instruments,1,3.2,3.2

@@ -1,0 +1,61 @@
+product_id,product_name,category,price,is_seasonal_bts
+SKU-001,Mathematics Textbook,Textbooks & Exam Guides,18.5,True
+SKU-002,Exam Past Papers Guide,Textbooks & Exam Guides,14.0,False
+SKU-003,Physics Fundamentals Textbook,Textbooks & Exam Guides,21.0,False
+SKU-004,Chemistry Lab & Theory Book,Textbooks & Exam Guides,19.5,False
+SKU-005,English Grammar Handbook,Textbooks & Exam Guides,13.5,False
+SKU-006,Computer Science Foundations,Textbooks & Exam Guides,22.0,False
+SKU-007,Biology Illustrated Textbook,Textbooks & Exam Guides,20.0,False
+SKU-008,Statistics Formula Compendium,Textbooks & Exam Guides,12.0,False
+SKU-009,World History Study Guide,Textbooks & Exam Guides,15.5,False
+SKU-010,Economics Revision Workbook,Textbooks & Exam Guides,16.0,False
+SKU-011,Spiral Register 200p,Notebooks & Registers,4.2,True
+SKU-012,Ruled Notebook 120p,Notebooks & Registers,2.5,False
+SKU-013,Plastic Book Cover Roll,Notebooks & Registers,3.5,True
+SKU-014,Name Label Stickers,Notebooks & Registers,2.0,True
+SKU-015,Grid Graph Notebook 100p,Notebooks & Registers,3.1,False
+SKU-016,Hardcover Lab Journal,Notebooks & Registers,6.8,False
+SKU-017,A4 Loose Leaf Ream 500s,Notebooks & Registers,7.9,False
+SKU-018,Pocket Memo Pad,Notebooks & Registers,1.8,False
+SKU-019,Index Flashcards 100pk,Notebooks & Registers,3.4,False
+SKU-020,Subject Divider Tabs,Notebooks & Registers,2.6,False
+SKU-021,A4 Sketchbook,Art & Geometry,5.5,False
+SKU-022,Acrylic Paint Set,Art & Geometry,11.0,False
+SKU-023,Paint Brush Pack,Art & Geometry,4.8,False
+SKU-024,Colored Pencils 24-Pack,Art & Geometry,6.2,False
+SKU-025,Oil Pastel Set 18-Color,Art & Geometry,5.4,False
+SKU-026,Watercolor Pan Palette,Art & Geometry,7.2,False
+SKU-027,Technical Drafting Compass,Art & Geometry,4.9,False
+SKU-028,T-Square Acrylic Ruler,Art & Geometry,5.8,False
+SKU-029,Geometry Box,Art & Geometry,6.5,True
+SKU-030,Canvas Board 3-Pack,Art & Geometry,9.5,False
+SKU-031,Blue Ballpoint Pack,Writing Instruments,2.8,True
+SKU-032,Gel Pen Pack,Writing Instruments,3.2,False
+SKU-033,Highlighter Set,Writing Instruments,4.5,False
+SKU-034,Permanent Marker,Writing Instruments,2.2,True
+SKU-035,Correction Tape,Writing Instruments,2.4,False
+SKU-036,Sticky Notes Pad,Writing Instruments,1.9,False
+SKU-037,Mechanical Pencil 0.5mm,Writing Instruments,3.0,False
+SKU-038,HB Graphite Pencil 12pk,Writing Instruments,2.1,False
+SKU-039,Whiteboard Marker 4-Pack,Writing Instruments,4.6,False
+SKU-040,Fountain Pen Ink Cartridges,Writing Instruments,3.8,False
+SKU-041,School Backpack,School Bags & Organizers,28.0,True
+SKU-042,Canvas Pencil Pouch,School Bags & Organizers,5.5,False
+SKU-043,Expanding Document Folder,School Bags & Organizers,6.4,False
+SKU-044,Mesh Desk Organizer,School Bags & Organizers,12.5,False
+SKU-045,Ring Binder A4 2-Inch,School Bags & Organizers,5.2,False
+SKU-046,Insulated Lunch Bag,School Bags & Organizers,14.5,False
+SKU-047,Zippered Laptop Sleeve,School Bags & Organizers,18.0,False
+SKU-048,Acrylic Bookends Pair,School Bags & Organizers,11.5,False
+SKU-049,Clipboard Storage Case,School Bags & Organizers,8.9,False
+SKU-050,Rolling Trolley School Bag,School Bags & Organizers,34.5,False
+SKU-051,Classic Fiction Novel,Fiction & Reading,12.5,False
+SKU-052,Magnetic Bookmark,Fiction & Reading,2.2,False
+SKU-053,Reading Light Clip,Fiction & Reading,7.5,False
+SKU-054,Mystery Thriller Paperback,Fiction & Reading,11.8,False
+SKU-055,Science Fiction Anthology,Fiction & Reading,14.2,False
+SKU-056,Short Stories Collection,Fiction & Reading,10.5,False
+SKU-057,Poetry Pocket Edition,Fiction & Reading,8.5,False
+SKU-058,Adjustable Book Stand,Fiction & Reading,15.0,False
+SKU-059,Fabric Book Sleeve,Fiction & Reading,9.2,False
+SKU-060,Literary Quote Notebook,Fiction & Reading,6.0,False

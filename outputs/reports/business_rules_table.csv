@@ -1,0 +1,7 @@
+rule_id,rule_name,condition,action,business_reason
+BR-01,Rule Quality Gate,Mined rule lift < 1.5 or confidence < 0.30,Discard weak association rules before candidate ranking.,Prevents noisy or coincidental cross-sell suggestions from eroding shopper trust.
+BR-02,No Basket Duplicates,Candidate item is already present in the customer's active basket.,Remove item from recommendation candidates.,Avoids redundant prompts for stationery or books already selected.
+BR-03,Top-5 Display Cap,Candidate list length exceeds 5 (or requested top_k).,Truncate final shelf output to at most 5 items.,Keeps checkout and product-page widgets scannable and reduces choice overload.
+BR-04,Seasonal Relevance Filter,"Active month is Off-Peak (not in Mar, Apr, Aug, Sep) and item is Peak-Only Back-to-School.",Suppress Peak-Only Back-to-School items and bundles during Off-Peak months.,Aligns merchandising with academic calendar demand instead of promoting admission packs off-season.
+BR-05,Category Diversity Cap,More than 2 recommended items share the same category.,Cap each category at 2 items unless fewer than top_k diverse candidates exist.,"Encourages cross-department basket expansion (e.g., pairing notebooks with pens and organizers)."
+BR-06,Cold-Start Fallback,Fewer than top_k recommendations remain after primary model scoring and filtering.,"Backfill remaining slots using Cosine Similarity first, then Popularity Baseline (is_fallback=True).","Guarantees helpful recommendations even for rare SKUs, single-item carts, or new shoppers."

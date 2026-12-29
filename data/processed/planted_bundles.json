@@ -1,0 +1,82 @@
+[
+  {
+    "bundle_id": "01",
+    "bundle_name": "01 BTS Starter Pack",
+    "scope": "Peak Only",
+    "prob": 0.28,
+    "peak_prob": 0.28,
+    "offpeak_prob": 0.0,
+    "items": [
+      "School Backpack",
+      "Plastic Book Cover Roll",
+      "Name Label Stickers",
+      "Geometry Box"
+    ]
+  },
+  {
+    "bundle_id": "02",
+    "bundle_name": "02 Textbook & Register Pack",
+    "scope": "Peak Only",
+    "prob": 0.24,
+    "peak_prob": 0.24,
+    "offpeak_prob": 0.0,
+    "items": [
+      "Mathematics Textbook",
+      "Spiral Register 200p",
+      "Blue Ballpoint Pack",
+      "Permanent Marker"
+    ]
+  },
+  {
+    "bundle_id": "03",
+    "bundle_name": "03 Exam Prep Bundle",
+    "scope": "Year-Round",
+    "prob": 0.15,
+    "peak_prob": 0.15,
+    "offpeak_prob": 0.15,
+    "items": [
+      "Exam Past Papers Guide",
+      "Highlighter Set",
+      "Sticky Notes Pad"
+    ]
+  },
+  {
+    "bundle_id": "04",
+    "bundle_name": "04 Art Studio Bundle",
+    "scope": "Year-Round",
+    "prob": 0.12,
+    "peak_prob": 0.12,
+    "offpeak_prob": 0.12,
+    "items": [
+      "A4 Sketchbook",
+      "Acrylic Paint Set",
+      "Paint Brush Pack"
+    ]
+  },
+  {
+    "bundle_id": "05",
+    "bundle_name": "05 Daily Study Bundle",
+    "scope": "Year-Round",
+    "prob": 0.18,
+    "peak_prob": 0.18,
+    "offpeak_prob": 0.18,
+    "items": [
+      "Ruled Notebook 120p",
+      "Gel Pen Pack",
+      "Correction Tape"
+    ]
+  },
+  {
+    "bundle_id": "06",
+    "bundle_name": "06 Reader's Corner",
+    "scope": "Year-Round",
+    "prob": 0.1,
+    "peak_prob": 0.1,
+    "offpeak_prob": 0.1,
+    "items": [
+      "Classic Fiction Novel",
+      "Magnetic Bookmark",
+      "Reading Light Clip"
+    ]
+  }
+]

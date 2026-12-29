@@ -1,0 +1,5 @@
+min_support,apriori_ms,fpgrowth_ms,speedup_factor,apriori_itemsets,fpgrowth_itemsets,itemsets_match,rule_count
+0.01,141.252,15201.066,0.01,1336,1336,True,17748
+0.02,30.504,2318.357,0.01,366,366,True,2198
+0.03,12.215,397.088,0.03,95,95,True,176
+0.05,6.057,289.345,0.02,63,63,True,148

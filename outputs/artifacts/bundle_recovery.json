@@ -1,0 +1,87 @@
+{
+  "recovery_rate": 1.0,
+  "recovered_count": 6,
+  "total_bundles": 6,
+  "bundles": [
+    {
+      "bundle_name": "01 BTS Starter Pack",
+      "scope": "Peak Only",
+      "prob": 0.28,
+      "items": [
+        "School Backpack",
+        "Plastic Book Cover Roll",
+        "Name Label Stickers",
+        "Geometry Box"
+      ],
+      "recovered": true,
+      "top_rule": "Name Label Stickers, School Backpack -> Geometry Box, Plastic Book Cover Roll",
+      "top_lift": 3.6655
+    },
+    {
+      "bundle_name": "02 Textbook & Register Pack",
+      "scope": "Peak Only",
+      "prob": 0.24,
+      "items": [
+        "Mathematics Textbook",
+        "Spiral Register 200p",
+        "Blue Ballpoint Pack",
+        "Permanent Marker"
+      ],
+      "recovered": true,
+      "top_rule": "Mathematics Textbook, Permanent Marker -> Blue Ballpoint Pack, Spiral Register 200p",
+      "top_lift": 4.2807
+    },
+    {
+      "bundle_name": "03 Exam Prep Bundle",
+      "scope": "Year-Round",
+      "prob": 0.15,
+      "items": [
+        "Exam Past Papers Guide",
+        "Highlighter Set",
+        "Sticky Notes Pad"
+      ],
+      "recovered": true,
+      "top_rule": "Exam Past Papers Guide, Highlighter Set -> Sticky Notes Pad",
+      "top_lift": 6.4401
+    },
+    {
+      "bundle_name": "04 Art Studio Bundle",
+      "scope": "Year-Round",
+      "prob": 0.12,
+      "items": [
+        "A4 Sketchbook",
+        "Acrylic Paint Set",
+        "Paint Brush Pack"
+      ],
+      "recovered": true,
+      "top_rule": "A4 Sketchbook, Paint Brush Pack -> Acrylic Paint Set",
+      "top_lift": 7.16
+    },
+    {
+      "bundle_name": "05 Daily Study Bundle",
+      "scope": "Year-Round",
+      "prob": 0.18,
+      "items": [
+        "Ruled Notebook 120p",
+        "Gel Pen Pack",
+        "Correction Tape"
+      ],
+      "recovered": true,
+      "top_rule": "Gel Pen Pack, Ruled Notebook 120p -> Correction Tape",
+      "top_lift": 4.7532
+    },
+    {
+      "bundle_name": "06 Reader's Corner",
+      "scope": "Year-Round",
+      "prob": 0.1,
+      "items": [
+        "Classic Fiction Novel",
+        "Magnetic Bookmark",
+        "Reading Light Clip"
+      ],
+      "recovered": true,
+      "top_rule": "Classic Fiction Novel, Magnetic Bookmark -> Reading Light Clip",
+      "top_lift": 8.3547
+    }
+  ]
+}

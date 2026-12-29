@@ -1,0 +1,18 @@
+column_name,dataset,data_type,description,example_value
+product_id,product_catalogue.csv,string,Unique SKU identifier (SKU-001 to SKU-060).,SKU-001
+product_name,product_catalogue.csv,string,Human-readable retail product name.,Mathematics Textbook
+category,product_catalogue.csv,string,Book and stationery department category (6 categories).,Textbooks & Exam Guides
+price,product_catalogue.csv,float,Unit retail price in USD ($1.50 to $35.00).,18.50
+is_seasonal_bts,product_catalogue.csv,bool,True if SKU belongs to Peak-Only Back-to-School bundles.,True
+transaction_id,transactions.csv,string,Unique line-item transaction identifier.,TXN_000001
+basket_id,transactions.csv,string,Unique shopping basket identifier grouping co-purchased items.,BASK_00001
+customer_id,transactions.csv,string,Customer account ID (CUST_0001 to CUST_0300).,CUST_0300
+timestamp,transactions.csv,datetime,Checkout date and time within calendar year 2025.,2025-01-01 09:20:47
+month,transactions.csv,int,Calendar month number (1 to 12).,1
+season,transactions.csv,string,"Retail season label: Peak (Mar, Apr, Aug, Sep) or Off-Peak.",Off-Peak
+product_id,transactions.csv,string,Foreign key linking to product_catalogue.csv.,SKU-021
+product_name,transactions.csv,string,Purchased product name.,A4 Sketchbook
+category,transactions.csv,string,Product category at time of purchase.,Art & Geometry
+quantity,transactions.csv,int,Number of units purchased for this line item.,1
+unit_price,transactions.csv,float,Unit price in USD.,5.50
+total_price,transactions.csv,float,Line-item revenue (quantity * unit_price).,5.50

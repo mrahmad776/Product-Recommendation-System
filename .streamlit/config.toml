@@ -1,0 +1,14 @@
+[theme]
+base = "light"
+primaryColor = "#9A3412"
+backgroundColor = "#F4F0E6"
+secondaryBackgroundColor = "#EBE5D8"
+textColor = "#1C1915"
+font = "sans serif"
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = true
+
+[server]
+headless = true
