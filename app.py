@@ -18,6 +18,16 @@ from src.ui.page_rule_explorer import render_rule_explorer_page
 from src.ui.page_storefront import render_storefront_page
 from src.ui.styles import inject_global_styles
 
+import logging
+
+
+class _IgnoreWinSocketReset(logging.Filter):
+    def filter(self, record: logging.LogRecord) -> bool:
+        return "_ProactorBasePipeTransport._call_connection_lost" not in record.getMessage()
+
+
+logging.getLogger("asyncio").addFilter(_IgnoreWinSocketReset())
+
 st.set_page_config(
     page_title=f"{BRAND_NAME}: Market Basket System",
     layout="wide",
