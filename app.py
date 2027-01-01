@@ -1,6 +1,8 @@
-"""Main Streamlit entrypoint for FolioLedger (4-screen Market Basket Dashboard)."""
+"""Main Streamlit entrypoint for FolioLedger (3-screen Market Basket Dashboard)."""
 
 from __future__ import annotations
+
+import logging
 
 import streamlit as st
 
@@ -13,12 +15,9 @@ from src.ui.components import (
 )
 from src.ui.data_loader import artifacts_ready, load_all_artifacts, load_recommenders
 from src.ui.page_analytics import render_analytics_page
-from src.ui.page_benchmarks import render_benchmarks_page
 from src.ui.page_rule_explorer import render_rule_explorer_page
 from src.ui.page_storefront import render_storefront_page
 from src.ui.styles import inject_global_styles
-
-import logging
 
 
 class _IgnoreWinSocketReset(logging.Filter):
@@ -64,8 +63,6 @@ def main() -> None:
         render_storefront_page(artifacts, recommenders)
     elif active_page == "rule_explorer":
         render_rule_explorer_page(artifacts)
-    elif active_page == "benchmarks":
-        render_benchmarks_page(artifacts)
     else:
         render_analytics_page(artifacts)
 
