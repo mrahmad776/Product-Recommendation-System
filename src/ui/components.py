@@ -146,8 +146,7 @@ def render_footer() -> None:
 def render_missing_artifacts_guard() -> None:
     """Render an archival setup screen when backend artifacts are missing."""
     missing = missing_artifact_paths()
-    missing_list = "
-".join(f"- `{p.as_posix()}`" for p in missing)
+    missing_list = chr(10).join(f"- `{p.as_posix()}`" for p in missing)
 
     with st.container(border=True):
         st.markdown(
